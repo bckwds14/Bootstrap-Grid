@@ -1,0 +1,47 @@
+/* Загальний фон сторінки */
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+/* Заголовок */
+h1 {
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+/* Усі блоки */
+div {
+  border-radius: 10px;
+}
+
+/* Трошки краси для карток */
+.bg-primary,
+.bg-success,
+.bg-danger,
+.bg-warning,
+.bg-info,
+.bg-secondary {
+  transition: 0.3s;
+}
+
+/* Ефект при наведенні */
+.bg-primary:hover,
+.bg-success:hover,
+.bg-danger:hover,
+.bg-warning:hover,
+.bg-info:hover,
+.bg-secondary:hover {
+  transform: scale(1.05);
+}
+
+/* Кнопка */
+button {
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Footer текст */
+footer p {
+  margin: 0;
+}
